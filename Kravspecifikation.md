@@ -33,3 +33,7 @@ När användaren startar en ny värld blir den inte publik. Utan användaren kan
 * Användaren ska kunna bygga fabriker.
 * Användaren ska kunna köpa ett nytt uppdrag.
 * Spelet ska ha intervaller där automatiska moment händer.
+
+#### I slutet av ett intervall
+* Användaren får betalt för det användarens fabriker producerar.
+* Användaren betalar hyra till motspelarna för de landområden man arrenderat.
