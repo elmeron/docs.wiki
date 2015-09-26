@@ -7,4 +7,4 @@
 * Användaren ska kunna läsa om hur spelet fungerar.
 * Användaren ska kunna se statistik över sina tidigare spel.
 
-## Nytt spel
+## Starta en ny värld
