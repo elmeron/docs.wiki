@@ -19,6 +19,9 @@ När användaren startar en ny värld blir den inte publik. Utan användaren kan
 * Användaren ska kunna ansluta sig till en slumpad värld.
 * Användaren ska kunna återansluta sig till ett spel den redan är aktiv i.
 
+#### Spelregler
+* Användaren ska kunna läsa om hur spelet fungerar.
+
 #### Användarstatistik
 * Användar- och spelstatistik ska samlas efter varje spel.
 * Användaren ska kunna se statistiken.
