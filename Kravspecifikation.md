@@ -1,6 +1,6 @@
 # Storyboard
 
-## Appen startas.
+## Appen startas
 * Det ska finnas en huvudmeny.
 * Användaren ska kunna starta en ny värld.
 * Användaren ska kunna hoppa in i en redan existerande värld (där spelet fortfarande är igång).
@@ -10,4 +10,4 @@
 ## Starta en ny värld
 När användaren startar en ny värld blir den inte publik. Utan användaren kan bara bjuda in personer som får spela.
 * Användaren ska kunna ställa in vissa parametrar som påverkar spelet.
-* Användaren ska kunna dela med sig av en länk som gör att andra spelare kan hoppa in i det spelet.
+* Användaren ska kunna dela med sig av en länk som andra spelare kan använda för att hoppa in i det spelet.
