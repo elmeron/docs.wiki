@@ -17,4 +17,4 @@ När användaren startar en ny värld blir den inte publik. Utan användaren kan
 ### Hoppa in i en redan existerande värld
 * Användaren ska kunna fylla i en kod som gör att den ansluter sig till den värld som är kopplad till den koden.
 * Användaren ska kunna ansluta sig till en slumpad värld.
-* Användaren ska kunna ansluta sig till ett spel den redan är aktiv i.
+* Användaren ska kunna återansluta sig till ett spel den redan är aktiv i.
