@@ -10,7 +10,6 @@ Nedan följer alla krav som ställs på spelet ur spelarens perspektiv.
 * Spelaren ska kunna se statistik över sina tidigare spel.
 
 #### Starta en ny värld
-När användaren startar en ny värld blir den inte publik. Utan användaren kan bara bjuda in personer som får spela.
 * Spelaren ska kunna ställa in vissa parametrar som påverkar spelet.
 * Spelaren ska kunna dela med sig av en kod som andra spelare kan använda för att hoppa in i det spelet.
 
