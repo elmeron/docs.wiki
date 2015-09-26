@@ -45,3 +45,4 @@ När användaren startar en ny värld blir den inte publik. Utan användaren kan
 
 #### Spelets slut
 * Om användaren köper ett landområde som är av typen "Elmeron" vinner användaren och spelet är slut.
+* Om användarens poängsumma uppnår spelets poängmål vinner användaren.
