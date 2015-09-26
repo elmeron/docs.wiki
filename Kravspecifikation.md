@@ -42,3 +42,6 @@ När användaren startar en ny värld blir den inte publik. Utan användaren kan
 * Användaren får betalt för det användarens fabriker producerar.
 * Användaren betalar hyra till motspelarna för de landområden man arrenderat.
 * Om ett uppdrag är fullbordat får användaren poäng.
+
+#### Spelets slut
+* Om användaren köper ett landområde som är av typen "Elmeron" vinner användaren och spelet är slut.
