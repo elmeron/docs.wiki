@@ -27,6 +27,11 @@ När användaren startar en ny värld blir den inte publik. Utan användaren kan
 * Användaren ska kunna se statistiken.
 
 ## Spelet
+* Användaren ska kunna köpa ett nytt landområde.
+* Användaren ska kunna köpa en ny ritning.
+* Användaren ska kunna köpa ett nytt uppdrag.
+* Användaren ska kunna hyra ett landområde en annan spelare äger.
+
 
 #### När man ansluter sig till en ny värld
 
