@@ -29,8 +29,10 @@ När användaren startar en ny värld blir den inte publik. Utan användaren kan
 ## Spelet
 * Användaren ska kunna köpa ett nytt landområde.
 * Användaren ska kunna hyra ett landområde som en annan spelare äger.
+* Spelaren ska kunna bestämma hur mycket hyran kostar för ett landområde.
 * Användaren ska kunna köpa en ny ritning.
-* Användaren ska kunna bygga fabriker.
+* Användaren ska kunna köpa fabriker.
+* Varje gång en ritning eller fabrik har köpts ökas priset.
 * Användaren ska kunna köpa ett nytt uppdrag.
 * Spelet ska ha intervaller där automatiska moment händer.
 
