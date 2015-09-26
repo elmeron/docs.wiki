@@ -1,4 +1,4 @@
-# Storyboard
+Nedan följer alla krav som ställs på spelet ur spelarens perspektiv.
 
 ## Meny
 * Det ska finnas en huvudmeny.
