@@ -11,3 +11,5 @@
 När användaren startar en ny värld blir den inte publik. Utan användaren kan bara bjuda in personer som får spela.
 * Användaren ska kunna ställa in vissa parametrar som påverkar spelet.
 * Användaren ska kunna dela med sig av en länk som andra spelare kan använda för att hoppa in i det spelet.
+
+## Hoppa in i en redan existerande värld
