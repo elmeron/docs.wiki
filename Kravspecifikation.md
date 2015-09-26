@@ -36,7 +36,7 @@ När användaren startar en ny värld blir den inte publik. Utan användaren kan
 
 #### Valuta
 * Det ska finnas pengar (inte riktiga...).
-* Det ska poäng.
+* Det ska finnas poäng.
 
 #### I slutet av ett intervall
 * Användaren får betalt för det användarens fabriker producerar.
