@@ -18,3 +18,7 @@ När användaren startar en ny värld blir den inte publik. Utan användaren kan
 * Användaren ska kunna fylla i en kod som gör att den ansluter sig till den värld som är kopplad till den koden.
 * Användaren ska kunna ansluta sig till en slumpad värld.
 * Användaren ska kunna återansluta sig till ett spel den redan är aktiv i.
+
+#### Användarstatistik
+* Användar- och spelstatistik ska samlas efter varje spel.
+* Användaren ska kunna se statistiken.
