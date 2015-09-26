@@ -1,12 +1,10 @@
-# Kravspecifikation
+# Storyboard
 
-## Storyboard
-
-### Appen startas.
+## Appen startas.
 * Det ska finnas en huvudmeny.
 * Användaren ska kunna starta en ny värld.
 * Användaren ska kunna hoppa in i en redan existerande värld (där spelet fortfarande är igång).
 * Användaren ska kunna läsa om hur spelet fungerar.
 * Användaren ska kunna se statistik över sina tidigare spel.
 
-### Nytt spel
+## Nytt spel
