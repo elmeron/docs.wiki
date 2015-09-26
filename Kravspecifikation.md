@@ -25,3 +25,9 @@ När användaren startar en ny värld blir den inte publik. Utan användaren kan
 #### Användarstatistik
 * Användar- och spelstatistik ska samlas efter varje spel.
 * Användaren ska kunna se statistiken.
+
+## Spelet
+
+#### När man ansluter sig till en ny värld
+
+#### När man återansluter sig till en värld
